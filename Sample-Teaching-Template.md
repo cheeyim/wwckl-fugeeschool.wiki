@@ -1,6 +1,6 @@
-Milestone - (MILESTONE #1)
-Week 1 – (TITLE HERE)
-Objective: (ONE LINER THINKING CONCEPT HERE. THIS IS THE TAKE HOME MESSAGE)
+###Milestone - (MILESTONE #1)
+###Week 1 – (TITLE HERE)
+###Objective: (ONE LINER THINKING CONCEPT HERE. THIS IS THE TAKE HOME MESSAGE)
 Duration: 2 – 2.5 hours
 
 1. Introduce & Inspire (15 mins)
